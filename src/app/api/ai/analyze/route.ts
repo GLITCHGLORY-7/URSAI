@@ -2,6 +2,8 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { GeminiRecommendationSchema } from "@/decision-engine/decisionEngine";
 
+export const maxDuration = 15;
+
 const AnalyzeRequestSchema = z.object({
   category: z.string(),
   locationName: z.string(),

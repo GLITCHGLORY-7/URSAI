@@ -1,6 +1,8 @@
 import { NextResponse } from "next/server";
 import type { Coordinates } from "@/types/ursai";
 
+export const maxDuration = 15;
+
 const serverRouteCache = new Map<
   string,
   { waypoints: Coordinates[]; distanceMeters: number; durationSeconds: number }

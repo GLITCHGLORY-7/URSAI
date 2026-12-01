@@ -80,7 +80,15 @@ export default function UrsaiCommandCenter() {
   useEffect(() => {
     const timer = setTimeout(() => {
       try {
-        if (!sessionStorage.getItem("ursai_intro_seen")) {
+        const params = new URLSearchParams(window.location.search);
+        const viewParam = params.get("view") as NavSection | null;
+        if (viewParam && NAV_ITEMS.some((item) => item.id === viewParam)) {
+          setActiveSection(viewParam);
+        }
+        const introParam = params.get("intro");
+        if (introParam === "1") {
+          setIntroOpen(true);
+        } else if (introParam !== "0" && !sessionStorage.getItem("ursai_intro_seen")) {
           setIntroOpen(true);
         }
       } catch {
