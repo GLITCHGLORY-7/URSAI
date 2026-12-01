@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import {
   ArrowRight,
@@ -133,9 +134,13 @@ export function UrsaiIntroOverlay({ open, onClose }: UrsaiIntroOverlayProps) {
         {/* Top Bar */}
         <div className="px-6 py-4 border-b border-[#E5EAF1] bg-[#F7F9FC] flex items-center justify-between gap-4">
           <div className="flex items-center gap-2.5">
-            <div className="h-8 w-8 rounded-lg bg-[#EFF6FF] border border-[#BFDBFE] flex items-center justify-center text-[#2563EB]">
-              <Cpu className="h-4 w-4" aria-hidden="true" />
-            </div>
+            <Image
+              src="/ursai-logo.jpg"
+              alt="URSAI Logo"
+              width={36}
+              height={36}
+              className="h-9 w-9 rounded-lg object-cover border border-[#E5EAF1] bg-[#FFFFFF]"
+            />
             <div>
               <div className="text-sm font-bold text-[#172033] tracking-tight">
                 URSAI — Urban Resource Swarm AI

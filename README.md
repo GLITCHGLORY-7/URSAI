@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="public/ursai-logo.jpg" alt="URSAI — Urban Resource Swarm AI Logo" width="220" />
+</p>
+
 # URSAI — Urban Resource Swarm AI
 
 **One City. Multiple Departments. Intelligent Coordination.**

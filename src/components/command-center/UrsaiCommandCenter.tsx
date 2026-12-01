@@ -1,13 +1,13 @@
 "use client";
 
 import dynamic from "next/dynamic";
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import {
   Activity,
   AlertTriangle,
   BarChart3,
   Bot,
-  Cpu,
   Flame,
   FlaskConical,
   Globe,
@@ -145,9 +145,13 @@ export default function UrsaiCommandCenter() {
               <Menu className="h-4 w-4" aria-hidden="true" />
             )}
           </button>
-          <div className="h-9 w-9 rounded-xl bg-[#EFF6FF] border border-[#BFDBFE] flex items-center justify-center text-[#2563EB]">
-            <Cpu className="h-5 w-5" aria-hidden="true" />
-          </div>
+          <Image
+            src="/ursai-logo.jpg"
+            alt="URSAI Logo"
+            width={36}
+            height={36}
+            className="h-9 w-9 rounded-xl object-cover border border-[#E5EAF1] bg-[#FFFFFF]"
+          />
           <div>
             <div className="flex items-center gap-2">
               <h1 className="text-base font-bold tracking-tight text-[#172033]">URSAI</h1>
