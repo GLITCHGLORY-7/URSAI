@@ -8,6 +8,20 @@ URSAI (**Urban Resource Swarm AI**) is an AI-assisted, multi-agent urban emergen
 
 ---
 
+## What is URSAI & What Does It Do?
+
+In a real city, when a major emergency happens—such as a road accident, a building fire, or an urban flood—**Ambulances, Police, Fire, Traffic, Hospitals, Electricity, and Water** usually operate in separate, disconnected systems. Because they don't share live information, ambulances get stuck in traffic, hospitals aren't warned in time, and resources are wasted.
+
+**URSAI brings all 12 city departments together into one intelligent coordination brain** called the **Swarm Coordinator**:
+
+1. **Detects & Analyzes the Emergency**: Evaluates incident type, severity, location, weather, traffic congestion, and hospital bed capacity using **Gemini AI + Zod validation** (with an automatic deterministic fallback if AI is offline).
+2. **Activates Only the Right Departments**: Instead of sending everyone blindly, URSAI selects only the needed departments (e.g., *Road Accident* → EMS, Police, Traffic, Hospital, and conditional Fire & Rescue).
+3. **Allocates Units & Resolves Conflicts**: Picks the nearest available simulated vehicle/crew and resolves multi-incident contention by priority without ever double-booking a unit.
+4. **Drives Along Real Chennai Roads & Transfers Patients**: Routes units along **actual Chennai street geometry** (via OSRM + a 31-node Chennai road-network fallback), activates simulated **Green Corridors**, and once an ambulance reaches the incident spot, searches for the **nearest ready hospital** and drives there to complete patient handover.
+5. **Tests "What-If" Scenarios & Resilience**: Lets operators simulate hospital outages, ambulance shortages, heavy rain, or AI/routing failures and inspect live analytics.
+
+---
+
 ## Table of Contents
 
 1. [What We Are Building & Why](#1-what-we-are-building--why)
